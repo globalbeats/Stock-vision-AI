@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#788577"/><stop offset=".5" stop-color="#aab4a5"/><stop offset="1" stop-color="#626f62"/>
+ </linearGradient>
+ <filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".015" numOctaves="3" seed="318"/><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .12 0"/></filter>
+</defs>
+<rect width="1200" height="700" fill="url(#g)"/>
+<rect width="1200" height="700" filter="url(#n)" opacity=".65"/>
+<g opacity=".16" fill="none" stroke="#fff" stroke-width="8">
+ <path d="M-80 140 C220 20 410 260 700 130 S1050 40 1300 190"/>
+ <path d="M-100 390 C180 270 430 510 760 350 S1080 300 1320 430"/>
+ <path d="M-50 610 C240 480 510 700 820 540 S1100 510 1320 620"/>
+</g>
+<rect x="45" y="560" width="1110" height="95" rx="20" fill="#000" opacity=".34"/>
+<text x="80" y="615" font-family="Arial,sans-serif" font-size="34" fill="#fff" font-weight="700">SV203 · Sage Mist</text>
+<text x="80" y="645" font-family="Arial,sans-serif" font-size="19" fill="#fff" opacity=".85">Original demo swatch · Solid</text>
+</svg>

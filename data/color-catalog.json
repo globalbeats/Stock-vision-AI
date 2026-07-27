@@ -1,0 +1,62 @@
+[
+  {
+    "code": "SV101",
+    "name": "Amber Oak",
+    "family": "Wood"
+  },
+  {
+    "code": "SV102",
+    "name": "Nordic Maple",
+    "family": "Wood"
+  },
+  {
+    "code": "SV103",
+    "name": "Walnut Ridge",
+    "family": "Wood"
+  },
+  {
+    "code": "SV104",
+    "name": "Smoked Ash",
+    "family": "Wood"
+  },
+  {
+    "code": "SV201",
+    "name": "Arctic White",
+    "family": "Solid"
+  },
+  {
+    "code": "SV202",
+    "name": "Graphite",
+    "family": "Solid"
+  },
+  {
+    "code": "SV203",
+    "name": "Sage Mist",
+    "family": "Solid"
+  },
+  {
+    "code": "SV204",
+    "name": "Deep Navy",
+    "family": "Solid"
+  },
+  {
+    "code": "SV301",
+    "name": "Silver Alloy",
+    "family": "Metallic"
+  },
+  {
+    "code": "SV302",
+    "name": "Bronze Alloy",
+    "family": "Metallic"
+  },
+  {
+    "code": "SV401",
+    "name": "Sandstone",
+    "family": "Stone"
+  },
+  {
+    "code": "SV402",
+    "name": "Midnight Stone",
+    "family": "Stone"
+  }
+]
